@@ -26,7 +26,7 @@ class Skeleton(Enemy):
         super().__init__(
             "Esqueleto",
             Stats(
-                113, 113, 29, 44, 5, magic_resist=2, speed=8, precision=8, evasion=2, crit_chance=0.05, crit_damage=1.5
+                164, 164, 47, 71, 5, magic_resist=2, speed=8, precision=8, evasion=2, crit_chance=0.05, crit_damage=1.5
             ),
             gold_min=10,
             gold_max=14,

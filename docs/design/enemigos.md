@@ -10,24 +10,24 @@ Pensada como apoyo para la revisión de nombres/habilidades repetidos, el poder 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Los Yermos | 1 | Goblin | normal | 4997 | +59% | 42 | 8-13 | 11 | 5%/160% | 2 | 0 | 5 | 3 | 1 | 0 | 0 | 4-6 |
 | 2 | Los Yermos | 2 | Rata Gigante | normal | 8095 | +106% | 39 | 10-17 | 15 | 5%/150% | 1 | 0 | 6 | 4 | 0 | 0 | 0 | 5-8 |
-| 3 | Los Yermos | 3 | Goblin Montaraz | normal | 11783 | +139% | 65 | 13-19 | 11 | 6%/150% | 2 | 0 | 9 | 3 | 0 | 0 | 0 | 5-7 |
+| 3 | Los Yermos | 3 | Goblin Montaraz | normal | 12690 | +158% | 70 | 13-19 | 11 | 6%/150% | 2 | 0 | 9 | 3 | 0 | 0 | 0 | 5-7 |
 | 4 | Los Yermos | 4 | Huargo | normal | 20667 | +236% | 66 | 19-28 | 13 | 5%/150% | 1 | 0 | 6 | 4 | 0 | 0 | 0 | 6-9 |
-| 5 | Los Yermos | 5 | Chamán Goblin | elite | 30489 | +296% | 99 | 18-28 | 13 | 6%/150% | 2 | 4 | 9 | 5 | 0 | 0 | 0 | 13-17 |
-| 6 | Los Yermos | 6 | Esqueleto | normal | 33821 | +252% | 113 | 29-44 | 8 | 5%/150% | 5 | 2 | 8 | 2 | 0 | 0 | 0 | 10-14 |
-| 7 | Los Yermos | 7 | Bandido | elite | 115752 | +863% | 175 | 42-62 | 12 | 10%/160% | 5 | 0 | 10 | 6 | 2 | 0 | 0 | 16-22 |
-| 8 | Los Yermos | 8 | Salteador | normal | 114800 | +664% | 172 | 43-65 | 12 | 6%/150% | 3 | 0 | 9 | 4 | 2 | 0 | 0 | 20-26 |
-| 9 | Los Yermos | 9 | Ogro del Yermo | elite | 151179 | +705% | 241 | 56-80 | 9 | 5%/150% | 5 | 0 | 8 | 1 | 4 | 0 | 0 | 30-38 |
-| 10 | Los Yermos | 10 | El Carnicero | guardian | 233356 | +894% | 306 | 77-109 | 8 | 5%/150% | 6 | 2 | 9 | 2 | 5 | 0 | 0 | 45-58 |
-| 11 | Bosque de los Susurros | 1 | Orco | normal | 45062 | +581% | 201 | 20-27 | 9 | 8%/175% | 6 | 1 | 10 | 3 | 3 | 0 | 0 | 21-29 |
-| 12 | Bosque de los Susurros | 2 | Espíritu Vengativo | normal | 82938 | +903% | 210 | 18-26 | 17 | 8%/170% | 3 | 2 | 10 | 9 | 8 | 0 | 0 | 30-40 |
-| 13 | Bosque de los Susurros | 3 | Troll | normal | 71162 | +588% | 342 | 16-25 | 10 | 3%/150% | 4 | 1 | 3 | 0 | 0 | 0 | 10 | 42-58 |
-| 14 | Bosque de los Susurros | 4 | Araña Tejesombras | normal | 86619 | +570% | 219 | 21-27 | 16 | 6%/150% | 3 | 0 | 11 | 8 | 2 | 0 | 0 | 60-75 |
-| 15 | Bosque de los Susurros | 5 | Druida Corrupto | elite | 95640 | +492% | 260 | 23-31 | 13 | 8%/160% | 4 | 6 | 12 | 5 | 0 | 3 | 0 | 80-100 |
-| 16 | Bosque de los Susurros | 6 | Oso Espectral | normal | 116403 | +477% | 356 | 25-33 | 11 | 5%/150% | 6 | 3 | 9 | 2 | 4 | 0 | 0 | 95-120 |
-| 17 | Bosque de los Susurros | 7 | Enjambre de Polillas Pálidas | elite | 147472 | +484% | 301 | 23-32 | 17 | 8%/160% | 3 | 1 | 12 | 10 | 1 | 0 | 0 | 115-145 |
-| 18 | Bosque de los Susurros | 8 | Lobo Umbrío | normal | 152040 | +382% | 368 | 26-35 | 13 | 7%/160% | 5 | 1 | 11 | 7 | 3 | 0 | 0 | 130-165 |
-| 19 | Bosque de los Susurros | 9 | Ent Corrompido | elite | 187489 | +376% | 591 | 33-44 | 8 | 5%/160% | 16 | 4 | 8 | 0 | 6 | 0 | 0 | 155-195 |
-| 20 | Bosque de los Susurros | 10 | El Enraizado | guardian | 211032 | +328% | 452 | 34-47 | 11 | 8%/160% | 9 | 8 | 11 | 4 | 4 | 5 | 0 | 190-240 |
+| 5 | Los Yermos | 5 | Chamán Goblin | elite | 74797 | +873% | 147 | 30-46 | 13 | 6%/150% | 2 | 4 | 9 | 5 | 0 | 0 | 0 | 13-17 |
+| 6 | Los Yermos | 6 | Esqueleto | normal | 79343 | +725% | 164 | 47-71 | 8 | 5%/150% | 5 | 2 | 8 | 2 | 0 | 0 | 0 | 10-14 |
+| 7 | Los Yermos | 7 | Bandido | elite | 166187 | +1283% | 195 | 54-80 | 12 | 10%/160% | 5 | 0 | 10 | 6 | 2 | 0 | 0 | 16-22 |
+| 8 | Los Yermos | 8 | Salteador | normal | 222758 | +1383% | 267 | 54-81 | 12 | 6%/150% | 3 | 0 | 9 | 4 | 2 | 0 | 0 | 20-26 |
+| 9 | Los Yermos | 9 | Ogro del Yermo | elite | 322875 | +1620% | 280 | 103-147 | 9 | 5%/150% | 5 | 0 | 8 | 1 | 4 | 0 | 0 | 30-38 |
+| 10 | Los Yermos | 10 | El Carnicero | guardian | 445986 | +1800% | 303 | 149-210 | 8 | 5%/150% | 6 | 2 | 9 | 2 | 5 | 0 | 0 | 45-58 |
+| 11 | Bosque de los Susurros | 1 | Orco | normal | 415015 | +6174% | 236 | 101-136 | 14 | 8%/175% | 6 | 1 | 10 | 3 | 3 | 0 | 0 | 21-29 |
+| 12 | Bosque de los Susurros | 2 | Espíritu Vengativo | normal | 595658 | +7104% | 329 | 52-75 | 27 | 8%/170% | 3 | 2 | 10 | 9 | 8 | 0 | 0 | 30-40 |
+| 13 | Bosque de los Susurros | 3 | Troll | normal | 765359 | +7305% | 344 | 107-167 | 16 | 3%/150% | 4 | 1 | 3 | 0 | 0 | 0 | 10 | 42-58 |
+| 14 | Bosque de los Susurros | 4 | Araña Tejesombras | normal | 1076690 | +8234% | 430 | 82-105 | 26 | 6%/150% | 3 | 0 | 11 | 8 | 2 | 0 | 0 | 60-75 |
+| 15 | Bosque de los Susurros | 5 | Druida Corrupto | elite | 1566750 | +9601% | 452 | 134-181 | 21 | 8%/160% | 4 | 6 | 12 | 5 | 0 | 3 | 0 | 80-100 |
+| 16 | Bosque de los Susurros | 6 | Oso Espectral | normal | 1507725 | +7369% | 463 | 152-201 | 18 | 5%/150% | 6 | 3 | 9 | 2 | 4 | 0 | 0 | 95-120 |
+| 17 | Bosque de los Susurros | 7 | Enjambre de Polillas Pálidas | elite | 2442963 | +9581% | 568 | 127-177 | 27 | 8%/160% | 3 | 1 | 12 | 10 | 1 | 0 | 0 | 115-145 |
+| 18 | Bosque de los Susurros | 8 | Lobo Umbrío | normal | 2302533 | +7200% | 575 | 156-210 | 21 | 7%/160% | 5 | 1 | 11 | 7 | 3 | 0 | 0 | 130-165 |
+| 19 | Bosque de los Susurros | 9 | Ent Corrompido | elite | 2446983 | +6106% | 438 | 291-387 | 16 | 5%/160% | 16 | 4 | 8 | 0 | 6 | 0 | 0 | 155-195 |
+| 20 | Bosque de los Susurros | 10 | El Enraizado | guardian | 3948311 | +7911% | 612 | 287-397 | 18 | 8%/160% | 9 | 8 | 11 | 4 | 4 | 5 | 0 | 190-240 |
 | 21 | Ciénaga de los Ahogados | 1 | Sanguijuela Colosal | normal | 118818 | +755% | 460 | 15-21 | 14 | 5%/150% | 10 | 2 | 9 | 6 | 3 | 0 | 0 | 150-190 |
 | 22 | Ciénaga de los Ahogados | 2 | Espantajo Anegado | normal | 127076 | +632% | 525 | 20-27 | 10 | 6%/150% | 13 | 1 | 8 | 2 | 4 | 0 | 0 | 160-200 |
 | 23 | Ciénaga de los Ahogados | 3 | Ahogado Errante | normal | 135960 | +526% | 480 | 21-29 | 11 | 6%/150% | 12 | 2 | 9 | 3 | 4 | 0 | 0 | 170-210 |

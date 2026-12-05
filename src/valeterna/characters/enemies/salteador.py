@@ -28,10 +28,10 @@ class Salteador(Enemy):
         super().__init__(
             "Salteador",
             Stats(
-                172,
-                172,
-                43,
-                65,
+                267,
+                267,
+                54,
+                81,
                 3,
                 speed=12,
                 precision=9,

@@ -30,10 +30,10 @@ class OgroDelYermo(Enemy):
         super().__init__(
             "Ogro del Yermo",
             Stats(
-                241,
-                241,
-                56,
-                80,
+                280,
+                280,
+                103,
+                147,
                 5,
                 speed=9,
                 precision=8,

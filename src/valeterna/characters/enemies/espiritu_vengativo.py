@@ -30,13 +30,13 @@ class EspirituVengativo(Enemy):
         super().__init__(
             "Espíritu Vengativo",
             Stats(
-                210,
-                210,
-                18,
-                26,
+                329,
+                329,
+                52,
+                75,
                 3,
                 magic_resist=2,
-                speed=17,
+                speed=27,
                 precision=10,
                 evasion=9,
                 crit_chance=0.08,

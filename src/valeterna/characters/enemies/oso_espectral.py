@@ -31,13 +31,13 @@ class OsoEspectral(Enemy):
         super().__init__(
             "Oso Espectral",
             Stats(
-                356,
-                356,
-                25,
-                33,
+                463,
+                463,
+                152,
+                201,
                 6,
                 magic_resist=3,
-                speed=11,
+                speed=18,
                 precision=9,
                 evasion=2,
                 crit_chance=0.05,

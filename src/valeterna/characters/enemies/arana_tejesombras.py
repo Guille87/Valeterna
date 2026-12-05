@@ -23,13 +23,13 @@ class AranaTejesombras(Enemy):
         super().__init__(
             "Araña Tejesombras",
             Stats(
-                219,
-                219,
-                21,
-                27,
+                430,
+                430,
+                82,
+                105,
                 3,
                 magic_resist=0,
-                speed=16,
+                speed=26,
                 precision=11,
                 evasion=8,
                 crit_chance=0.06,
