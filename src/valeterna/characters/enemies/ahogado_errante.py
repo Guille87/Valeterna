@@ -23,13 +23,13 @@ class AhogadoErrante(Enemy):
         super().__init__(
             "Ahogado Errante",
             Stats(
-                480,
-                480,
-                21,
-                29,
+                498,
+                498,
+                274,
+                379,
                 12,
                 magic_resist=2,
-                speed=11,
+                speed=22,
                 precision=9,
                 evasion=3,
                 crit_chance=0.06,

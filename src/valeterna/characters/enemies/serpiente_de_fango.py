@@ -22,13 +22,13 @@ class SerpienteDeFango(Enemy):
         super().__init__(
             "Serpiente de Fango",
             Stats(
-                500,
-                500,
-                18,
-                25,
+                651,
+                651,
+                258,
+                358,
                 11,
                 magic_resist=1,
-                speed=15,
+                speed=30,
                 precision=11,
                 evasion=8,
                 crit_chance=0.07,

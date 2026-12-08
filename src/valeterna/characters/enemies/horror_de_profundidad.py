@@ -21,13 +21,13 @@ class HorrorDeProfundidad(Enemy):
         super().__init__(
             "Horror de Profundidad",
             Stats(
-                595,
-                595,
-                26,
-                35,
+                667,
+                667,
+                462,
+                622,
                 15,
                 magic_resist=2,
-                speed=10,
+                speed=20,
                 precision=9,
                 evasion=3,
                 crit_chance=0.06,

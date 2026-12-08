@@ -29,13 +29,13 @@ class SanguijuelaColosal(Enemy):
         super().__init__(
             "Sanguijuela Colosal",
             Stats(
-                460,
-                460,
-                15,
-                21,
+                442,
+                442,
+                178,
+                249,
                 10,
                 magic_resist=2,
-                speed=14,
+                speed=28,
                 precision=9,
                 evasion=6,
                 crit_chance=0.05,

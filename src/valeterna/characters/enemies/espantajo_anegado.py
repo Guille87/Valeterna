@@ -19,13 +19,13 @@ class EspantajoAnegado(Enemy):
         super().__init__(
             "Espantajo Anegado",
             Stats(
-                525,
-                525,
-                20,
-                27,
+                438,
+                438,
+                277,
+                374,
                 13,
                 magic_resist=1,
-                speed=10,
+                speed=20,
                 precision=8,
                 evasion=2,
                 crit_chance=0.06,

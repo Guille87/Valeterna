@@ -24,13 +24,13 @@ class CangrejoAcorazado(Enemy):
         super().__init__(
             "Cangrejo Acorazado",
             Stats(
-                775,
-                775,
-                24,
-                32,
+                470,
+                470,
+                431,
+                575,
                 20,
                 magic_resist=3,
-                speed=7,
+                speed=20,
                 precision=7,
                 evasion=0,
                 crit_chance=0.05,

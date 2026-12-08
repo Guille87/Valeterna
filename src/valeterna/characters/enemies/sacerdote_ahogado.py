@@ -29,13 +29,13 @@ class SacerdoteAhogado(Enemy):
         super().__init__(
             "Sacerdote Ahogado",
             Stats(
-                545,
-                545,
-                22,
-                30,
+                683,
+                683,
+                182,
+                248,
                 12,
                 magic_resist=8,
-                speed=12,
+                speed=24,
                 precision=13,
                 evasion=5,
                 crit_chance=0.08,
