@@ -4,6 +4,7 @@ import io
 from valeterna.characters.enemies.bandido import Bandido
 from valeterna.characters.enemies.goblin import Goblin
 from valeterna.characters.enemies.mage import Mago
+from valeterna.characters.enemies.skeleton import Skeleton
 from valeterna.characters.enemies.troll import Troll
 from valeterna.combat.battle import (
     _MIN_XP_MULTIPLIER,
@@ -969,10 +970,10 @@ def test_enemy_default_perform_turn_applies_crit_multiplier(player, monkeypatch)
 
 
 def test_attempt_flee_is_always_successful_when_player_is_at_least_as_fast(player):
-    troll = Troll()  # speed 5, jugador speed 10 -> jugador es más rápido -> 100%
-    assert player.stats.speed >= troll.stats.speed
+    esqueleto = Skeleton()  # speed 8, jugador speed 10 -> jugador es más rápido -> 100%
+    assert player.stats.speed >= esqueleto.stats.speed
     for _ in range(20):
-        assert _attempt_flee(player, troll) is True
+        assert _attempt_flee(player, esqueleto) is True
 
 
 def test_attempt_flee_chance_drops_but_never_reaches_zero_when_enemy_is_faster(player, monkeypatch):

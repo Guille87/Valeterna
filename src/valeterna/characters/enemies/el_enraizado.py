@@ -38,13 +38,13 @@ class ElEnraizado(Enemy):
         super().__init__(
             "El Enraizado",
             Stats(
-                452,
-                452,
-                34,
-                47,
+                612,
+                612,
+                287,
+                397,
                 9,
                 magic_resist=8,
-                speed=11,
+                speed=18,
                 precision=11,
                 evasion=4,
                 crit_chance=0.08,

@@ -27,10 +27,10 @@ class Bandido(Enemy):
         super().__init__(
             "Bandido",
             Stats(
-                175,
-                175,
-                42,
-                62,
+                195,
+                195,
+                54,
+                80,
                 5,
                 speed=12,
                 precision=10,

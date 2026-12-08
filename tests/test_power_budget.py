@@ -219,10 +219,16 @@ _KNOWN_OUT_OF_RANGE = {
     # `target_score()` esperaría — no es un error, la fórmula de poder no ve
     # "cuántos turnos dura la pelea", solo vida×velocidad×daño medio; los
     # rangos formales de la zona quedaron pensados para el otro criterio.
-    # En el Bosque, el refuerzo anterior (más modesto) ya sacaba a Troll y
-    # Araña Tejesombras del rango formal — antes eran los dos únicos
-    # enemigos de la zona que sí encajaban, junto con Orco (que sigue
-    # encajando).
+    # El Bosque de los Susurros recibió esa misma segunda pasada después: sus
+    # 10 enemigos (Espíritu Vengativo incluido — su poder anómalo deja de ser
+    # un caso aparte cuando el criterio son los turnos y no `power_score()`)
+    # se reescalaron con `--propose-zone ... --apply` para clavar una rampa de
+    # 7→12 turnos en matarlos y 7→5 en que te maten, así que Orco, el único
+    # que aún encajaba en el rango formal, también sale de él. Esto deja a El
+    # Enraizado MUY por encima de Gárgola (primer enemigo del Cañón, aún sin
+    # esta pasada) — la continuidad entre zonas se recupera cuando se
+    # recalibre el Cañón con el mismo criterio.
+    "Orco",
     "Chamán Goblin",
     "Esqueleto",
     "Bandido",

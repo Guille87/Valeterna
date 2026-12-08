@@ -22,13 +22,13 @@ class Troll(Enemy):
         super().__init__(
             "Troll",
             Stats(
-                342,
-                342,
-                16,
-                25,
+                344,
+                344,
+                107,
+                167,
                 4,
                 magic_resist=1,
-                speed=10,
+                speed=16,
                 precision=3,
                 evasion=0,
                 crit_chance=0.03,

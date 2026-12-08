@@ -29,13 +29,13 @@ class EnjambrePolillas(Enemy):
         super().__init__(
             "Enjambre de Polillas Pálidas",
             Stats(
-                301,
-                301,
-                23,
-                32,
+                568,
+                568,
+                127,
+                177,
                 3,
                 magic_resist=1,
-                speed=17,
+                speed=27,
                 precision=12,
                 evasion=10,
                 crit_chance=0.08,

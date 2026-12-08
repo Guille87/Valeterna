@@ -31,13 +31,13 @@ class EntCorrompido(Enemy):
         super().__init__(
             "Ent Corrompido",
             Stats(
-                591,
-                591,
-                33,
-                44,
+                438,
+                438,
+                291,
+                387,
                 16,
                 magic_resist=4,
-                speed=8,
+                speed=16,
                 precision=8,
                 evasion=0,
                 crit_chance=0.05,

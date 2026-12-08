@@ -35,10 +35,10 @@ class ElCarnicero(Enemy):
         super().__init__(
             "El Carnicero",
             Stats(
-                306,
-                306,
-                77,
-                109,
+                303,
+                303,
+                149,
+                210,
                 6,
                 magic_resist=2,
                 speed=8,

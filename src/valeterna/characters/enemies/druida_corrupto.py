@@ -29,13 +29,13 @@ class DruidaCorrupto(Enemy):
         super().__init__(
             "Druida Corrupto",
             Stats(
-                260,
-                260,
-                23,
-                31,
+                452,
+                452,
+                134,
+                181,
                 4,
                 magic_resist=6,
-                speed=13,
+                speed=21,
                 precision=12,
                 evasion=5,
                 crit_chance=0.08,

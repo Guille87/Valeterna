@@ -22,13 +22,13 @@ class Orc(Enemy):
         super().__init__(
             "Orco",
             Stats(
-                201,
-                201,
-                20,
-                27,
+                236,
+                236,
+                101,
+                136,
                 6,
                 magic_resist=1,
-                speed=9,
+                speed=14,
                 precision=10,
                 evasion=3,
                 crit_chance=0.08,

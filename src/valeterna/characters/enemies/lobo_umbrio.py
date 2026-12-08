@@ -19,13 +19,13 @@ class LoboUmbrio(Enemy):
         super().__init__(
             "Lobo Umbrío",
             Stats(
-                368,
-                368,
-                26,
-                35,
+                575,
+                575,
+                156,
+                210,
                 5,
                 magic_resist=1,
-                speed=13,
+                speed=21,
                 precision=11,
                 evasion=7,
                 crit_chance=0.07,

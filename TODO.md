@@ -1792,15 +1792,49 @@ solo anotados aquí**:
      por enemigo"): sin la penalización, ese grindeo llegaba a nivel 34 y
      ~20x el poder de El Carnicero; con ella, se queda en nivel 14 y ~2.7x
      — muy cerca del 2.0x de una partida limpia sin grindear nada.
+- [x] **Segunda pasada aplicada al Bosque de los Susurros** (rama
+  `balance/bosque-turnos`). La herramienta `tools/measure_combat_turns.py`
+  gana un modo `--propose-zone ZONA --target-kill A B --target-cost A B
+  [--elite-factor F] [--guardian-cost C] [--skip-tier N] [--enemy-speed-scale S]
+  [--apply]`: dadas dos rampas (turnos que tarda el jugador en matarlo, y
+  fracción de su vida que cuesta la pelea) calcula, enemigo por enemigo, la
+  vida y el ataque exactos que las clavan y, con `--apply`, reescribe vida,
+  ataque y velocidad en los archivos (solo si los valores actuales coinciden
+  con los medidos).
+  - **Corrección de rumbo**: la primera versión solo miraba "turnos para
+    matarte" e ignoraba la **velocidad ATB** (el jugador actúa 2-5 veces por
+    cada acción del enemigo); con eso El Carnicero ganaba el 98% de las veces
+    con "atacar siempre". Ahora la métrica es `hp_cost` (fracción de la vida
+    del jugador que cuesta la pelea, con la velocidad dentro) y Los Yermos se
+    recalibró con ella (saltando Goblin, Rata Gigante y Huargo, que estaban
+    bien a mano). Objetivos: Yermos 4→10 turnos, coste 30%→70% (élites ×1.25,
+    guardián 95%); Bosque 7→12 turnos, coste 50%→85% (élites ×1.2, guardián
+    105%).
+  - **Velocidad del Bosque ×1.6** (el usuario pidió subir también velocidad):
+    sin ello los lentos (Ent, velocidad 8) necesitaban un ataque absurdo, porque
+    el jugador gana 1.6 de velocidad por nivel. Se mantienen las identidades
+    (Espíritu/Enjambre/Araña rápidos, Orco/Ent lentos); el Ent se subió a mano
+    a 16 para que su ataque no supere al del guardián.
+  - Validación con el motor real (Monte Carlo, atacar siempre, sin pociones ni
+    habilidades): Yermos 97-100% hasta el Salteador, Ogro 65%, Carnicero 50%;
+    Bosque 100% los primeros, Araña 50%, Enjambre 12%, El Enraizado 2% —
+    pensado para que pociones, taberna y habilidades importen en los guardianes.
+  - Armas/armadura/oro y el jugador **no** se tocan.
+  - **Espíritu Vengativo** (anomalía de `power_score()`) queda cubierto por la
+    misma rampa.
+  - El Enraizado queda muy por encima de Gárgola (Cañón, aún sin esta
+    pasada): la continuidad entre zonas se recupera al recalibrar el Cañón.
+  - Pendiente: armadura y resistencia mágica de los enemigos no se han tocado
+    (la herramienta aún no las escala).
 
 **Progreso**: de los frentes de esta sección, ya están hechos la tabla de
 referencia, la revisión de drops (poder y coherencia), el rebalanceo de
 poder temprano (equipo/nivel, dos pasadas), la reclasificación de élites y
-la revisión de la tienda. Queda por delante aplicar esta misma segunda
-pasada (turnos reales) al resto de zonas (Bosque en adelante, hoy solo
-calibradas contra la primera pasada de `power_score()`), además de las
-variantes de poción y la revisión de nombres/habilidades repetidas entre
-zonas. Cuando se cierren esos frentes, toca retomar el ROADMAP
+la revisión de la tienda. La segunda pasada (turnos reales) está aplicada a
+Los Yermos y al Bosque; queda por delante aplicarla al resto de zonas
+(Ciénaga en adelante, hoy solo calibradas contra la primera pasada de
+`power_score()`), además de las variantes de poción y la revisión de
+nombres/habilidades repetidas entre zonas. Cuando se cierren esos frentes, toca retomar el ROADMAP
 (`ROADMAP.md`), que sigue con la fase "Enemies III" (habilidades de clase
 de hito alto, misiones secundarias) y "Main story" tras esto.
 
