@@ -1827,12 +1827,21 @@ solo anotados aquí**:
   - Pendiente: armadura y resistencia mágica de los enemigos no se han tocado
     (la herramienta aún no las escala).
 
+- [x] **Segunda pasada aplicada a la Ciénaga de los Ahogados** (rama
+  `balance/cienaga-turnos`). Antes cada pelea costaba un 2% de la vida del
+  jugador. Objetivo: 8→13 turnos, coste 50%→80% (élites ×1.15, guardián
+  95%), velocidad ×2.0 (Cangrejo 20 y Guardián del Templo 22, subidos a mano).
+  Chamán del Cieno, Sacerdote Ahogado y El Anegado pegan bastante menos de lo
+  que da la herramienta: su maldición/confusión/autocuración no entran en el
+  modelo analítico y se ajustaron con el motor real (64% / 68% / 35% de
+  victorias atacando siempre, sin pociones; el resto 78-100%).
+
 **Progreso**: de los frentes de esta sección, ya están hechos la tabla de
 referencia, la revisión de drops (poder y coherencia), el rebalanceo de
 poder temprano (equipo/nivel, dos pasadas), la reclasificación de élites y
 la revisión de la tienda. La segunda pasada (turnos reales) está aplicada a
-Los Yermos y al Bosque; queda por delante aplicarla al resto de zonas
-(Ciénaga en adelante, hoy solo calibradas contra la primera pasada de
+Los Yermos, al Bosque y a la Ciénaga; queda por delante aplicarla al resto
+de zonas (Cañón en adelante, hoy solo calibradas contra la primera pasada de
 `power_score()`), además de las variantes de poción y la revisión de
 nombres/habilidades repetidas entre zonas. Cuando se cierren esos frentes, toca retomar el ROADMAP
 (`ROADMAP.md`), que sigue con la fase "Enemies III" (habilidades de clase

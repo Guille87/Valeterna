@@ -26,13 +26,13 @@ class ChamanDelCieno(Enemy):
         super().__init__(
             "Chamán del Cieno",
             Stats(
-                515,
-                515,
-                19,
-                26,
+                574,
+                574,
+                187,
+                255,
                 10,
                 magic_resist=7,
-                speed=12,
+                speed=24,
                 precision=12,
                 evasion=5,
                 crit_chance=0.08,

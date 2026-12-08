@@ -40,13 +40,13 @@ class ElAnegado(Enemy):
         super().__init__(
             "El Anegado",
             Stats(
-                605,
-                605,
-                25,
-                34,
+                722,
+                722,
+                285,
+                387,
                 18,
                 magic_resist=9,
-                speed=11,
+                speed=22,
                 precision=12,
                 evasion=4,
                 crit_chance=0.08,

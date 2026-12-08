@@ -33,13 +33,13 @@ class GuardianDelTemploHundido(Enemy):
         super().__init__(
             "Guardián del Templo Hundido",
             Stats(
-                640,
-                640,
-                28,
-                38,
+                599,
+                599,
+                533,
+                723,
                 22,
                 magic_resist=6,
-                speed=9,
+                speed=22,
                 precision=9,
                 evasion=0,
                 crit_chance=0.06,
