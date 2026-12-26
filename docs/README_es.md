@@ -10,10 +10,11 @@
 [![Pull requests](https://img.shields.io/github/issues-pr/Guille87/Valeterna)](https://github.com/Guille87/Valeterna/pulls)
 
 **Valeterna** es un RPG de batalla por turnos en consola, en español, escrito en
-Python. Enfréntate a una cadena de 14 enemigos, gestiona equipo y pociones,
-fabrica objetos en la herrería y haz crecer a tu personaje. Se juega enteramente
-en la terminal — no hay ventana gráfica; `colorama` da color y `pygame` (solo el
-mixer) pone la música.
+Python. Sal de la aldea de Piedrablanca, explora siete zonas, habla con sus gentes
+y ábrete paso hasta el Dragón, mientras gestionas equipo y pociones, fabricas
+objetos en la herrería y haces crecer a tu personaje. Se juega enteramente en la
+terminal — no hay ventana gráfica; `colorama` da color y `pygame` (solo el mixer)
+pone la música.
 
 <p align="center"><img src="../docs/screenshot.svg" alt="Un combate contra un Goblin: ataque, turnos ATB, victoria y subida de nivel" width="640"></p>
 
@@ -21,16 +22,21 @@ mixer) pone la música.
 
 - Combate **ATB (Active Time Battle)**: el combatiente más rápido actúa más veces,
   no es una alternancia estricta.
-- **14 enemigos** con mecánicas propias y una cadena de desbloqueo fija que termina en el Dragón.
-- **11 huecos de equipo estilo Diablo**, cada uno con una estadística base garantizada más secundarias aleatorias.
-- **Herrería** (12 recetas), **tienda** y un **bestiario** que se completa a medida que ganas.
-- Daño físico y mágico, penetración, debilidades elementales y efectos de estado.
+- **4 clases** (Aventurero, Guerrero, Pícaro, Arcanista) con sus propias
+  estadísticas, crecimiento y habilidades pasivas y activas que se desbloquean.
+- **61 enemigos** con una cadena de desbloqueo fija, élites y guardianes de zona, que termina en el Dragón.
+- **Un mundo que explorar**: 7 zonas y una aldea como centro, con viaje rápido,
+  personajes con diálogos ramificados y notas de historia que se guardan en un diario.
+- **11 huecos de equipo estilo Diablo**, cada uno con una estadística base garantizada y hasta tres secundarias.
+- **Herrería** (15 recetas), **tienda** y un **bestiario** que revela más cuantas más veces derrotas a un enemigo.
+- Daño físico y mágico, penetración, 7 elementos con debilidades y resistencias,
+  efectos de estado y reacciones elementales.
 - Guardado/carga en JSON con copia de seguridad automática; registro de errores en disco e informe opcional a Discord.
 
 ## Requisitos
 
 - Python **3.10 o superior** (la CI prueba 3.10–3.13).
-- **Solo Windows** por ahora: el modo auto-batalla usa `msvcrt` para poder cancelarse con `q`.
+- **Windows** o **Linux** (la CI prueba ambos). El ejecutable empaquetado solo se genera para Windows.
 
 ## Instalación
 
@@ -42,7 +48,7 @@ python -m venv env
 pip install -e ".[dev]"
 ```
 
-El extra `[dev]` añade `pytest`, `pytest-cov` y `ruff`. Si solo quieres jugar, `pip install -e .` es suficiente.
+El extra `[dev]` añade `pytest`, `pytest-cov`, `ruff` y `pyright`. Si solo quieres jugar, `pip install -e .` es suficiente.
 
 ## Ejecutar
 
@@ -58,6 +64,7 @@ python main.py
 pytest                              # ejecutar la suite
 pytest --cov=valeterna        # con cobertura
 ruff check . && ruff format --check .
+pyright                             # comprobación de tipos
 ```
 
 ## Generar un ejecutable
